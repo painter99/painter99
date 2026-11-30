@@ -6,6 +6,8 @@ I have over 15 years of experience in industrial manufacturing — quality contr
 
 ## What I am doing now
 
+I run Home Assistant OS in a KVM virtual machine on my own Linux server. I manage its configuration using GitOps: version control, automated deployment, and the ability to roll back to a previous version. I also regularly work on backups and monitoring.
+
 From my phone, I direct the development workflow: an AI agent executes tasks on a separate computer. I prepare written specifications and verify results using automated tests that run automatically; AI creates both the code and the tests.
 
 ## Selected projects
