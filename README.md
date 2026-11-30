@@ -6,6 +6,8 @@ Mám více než 15 let zkušeností z průmyslové výroby — kontrola kvality,
 
 ## Čemu se teď věnuji
 
+Na vlastním Linux serveru provozuji Home Assistant OS ve virtuálním stroji KVM. Konfiguraci spravuji pomocí GitOps: verzování, automatické nasazení a možnost návratu k předchozí verzi. Průběžně se věnuji také zálohám a monitoringu.
+
 Z telefonu řídím vývojový workflow: AI agent vykonává úlohy na samostatném počítači. Připravuji textové specifikace a výsledky ověřuji automatizovanými testy, které se spouštějí automaticky; kód i testy vytváří AI.
 
 ## Vybrané projekty
