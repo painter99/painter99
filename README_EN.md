@@ -6,13 +6,16 @@ I have over 15 years of experience in industrial manufacturing — quality contr
 
 ## What I am doing now
 
-I run a Linux server at home: Home Assistant in a KVM virtual machine, plus a handful of services that only talk to each other over loopback or through a firewall. The configuration is versioned in git. I back up the whole machine and regularly test restoring from backup.
+I run a Linux server at home with Home Assistant in a KVM virtual machine. I keep its configuration out of the UI, in a private git repository: the repository is the source of truth and a Git pull add-on loads it into Home Assistant automatically, so every change has a history and can be rolled back.
+
+Home automation runs on top of that — reminders and notifications that reach my phone, and routines that would otherwise need watching by hand. My own checks watch the machine and report deviations. I back up the whole machine and regularly test restoring from backup.
 
 I manage the server mostly from my phone through the Agora app: I describe the task, an agent carries it out, and I verify the result. The agent has only the permissions I grant it. Heavier work goes to an agent in OpenCode on the server — every task has a scope fixed in advance and a test gate, every change is reviewed by a second model, and changes to the main branch are approved by hand.
 
 ## What I work with
 
 - **System and infrastructure** — Debian, systemd, KVM/libvirt, ufw, Tailscale, restic, git, GitHub Actions
+- **Home automation** — Home Assistant, YAML and Jinja templates, ntfy
 - **Data** — Neo4j, Graphiti (graph memory)
 - **AI layer** — OpenCode, Agora, LiteLLM, MCP, Ollama Cloud
 - **Languages** — Python, Bash, Kotlin, Java, YAML
