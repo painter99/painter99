@@ -6,9 +6,17 @@ Mám více než 15 let zkušeností z průmyslové výroby — kontrola kvality,
 
 ## Čemu se teď věnuji
 
-Na vlastním Linux serveru provozuji Home Assistant OS ve virtuálním stroji KVM. Konfiguraci spravuji pomocí GitOps: verzování, automatické nasazení a možnost návratu k předchozí verzi. Průběžně se věnuji také zálohám a monitoringu.
+Doma provozuji Linux server: Home Assistant ve virtuálním stroji KVM a vedle něj několik služeb, které mezi sebou mluví jen po loopbacku nebo přes firewall. Konfigurace je verzovaná v gitu, celý stroj zálohuji a obnovu ze zálohy pravidelně zkouším.
 
-Z telefonu řídím vývojový workflow: AI agent vykonává úlohy na samostatném počítači. Připravuji textové specifikace a výsledky ověřuji automatizovanými testy, které se spouštějí automaticky; kód i testy vytváří AI.
+Server spravuji převážně z telefonu přes aplikaci Agora: úkon zadám, agent ho provede a já ověřím výsledek. Agent má jen ta práva, která mu nastavím. Náročnější úlohy předávám agentovi v OpenCode na serveru — každé zadání má předem daný rozsah a testovací bránu, každou změnu recenzuje druhý model a změny do hlavní větve schvaluji ručně.
+
+## S čím pracuji
+
+- **Systém a infrastruktura** — Debian, systemd, KVM/libvirt, ufw, Tailscale, restic, git, GitHub Actions
+- **Data** — Neo4j, Graphiti (grafová paměť)
+- **AI vrstva** — OpenCode, Agora, LiteLLM, MCP, Ollama Cloud
+- **Jazyky** — Python, Bash, Kotlin, Java, YAML
+- **Testování** — unittest, pytest, shellové branky, CI
 
 ## Vybrané projekty
 

@@ -6,9 +6,17 @@ I have over 15 years of experience in industrial manufacturing — quality contr
 
 ## What I am doing now
 
-I run Home Assistant OS in a KVM virtual machine on my own Linux server. I manage its configuration using GitOps: version control, automated deployment, and the ability to roll back to a previous version. I also regularly work on backups and monitoring.
+I run a Linux server at home: Home Assistant in a KVM virtual machine, plus a handful of services that only talk to each other over loopback or through a firewall. The configuration is versioned in git. I back up the whole machine and regularly test restoring from backup.
 
-From my phone, I direct the development workflow: an AI agent executes tasks on a separate computer. I prepare written specifications and verify results using automated tests that run automatically; AI creates both the code and the tests.
+I manage the server mostly from my phone through the Agora app: I describe the task, an agent carries it out, and I verify the result. The agent has only the permissions I grant it. Heavier work goes to an agent in OpenCode on the server — every task has a scope fixed in advance and a test gate, every change is reviewed by a second model, and changes to the main branch are approved by hand.
+
+## What I work with
+
+- **System and infrastructure** — Debian, systemd, KVM/libvirt, ufw, Tailscale, restic, git, GitHub Actions
+- **Data** — Neo4j, Graphiti (graph memory)
+- **AI layer** — OpenCode, Agora, LiteLLM, MCP, Ollama Cloud
+- **Languages** — Python, Bash, Kotlin, Java, YAML
+- **Testing** — unittest, pytest, shell gates, CI
 
 ## Selected projects
 
