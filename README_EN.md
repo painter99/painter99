@@ -31,11 +31,11 @@ I run a Linux server at home with Home Assistant, and it teaches me testing: I t
 - A gate: tests and review before a change moves on.
 - Manual approval; the agent gets only the permissions I grant. An AI agent helps me write the code; I understand it because every change goes through tests and review.
 
-## What I work with
+## What I use and what I am learning
 
-- Daily: Debian, systemd, Home Assistant, YAML and Jinja, git.
-- Scripts and tests: Python, Bash; unittest, pytest — with the agent's assistance.
-- Basics: Kotlin, Java (a course and one Android project).
+- **Daily** — Debian, systemd, Home Assistant, YAML and Jinja, git.
+- **Learning** — Python and Bash (scripts and tests), Kotlin and Java (basics).
+- **An AI agent helps me write the code** — I read it, test it, and decide about it.
 
 ## Background
 

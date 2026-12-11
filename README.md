@@ -31,11 +31,11 @@ Doma provozuju Linux server s Home Assistantem a učím se u toho testovat: kaž
 - Brána: testy a review, než změna postoupí dál.
 - Ruční schválení; agent má jen práva, která mu dám. Kód mi pomáhá psát AI agent; rozumím mu proto, že každá změna projde testy a review.
 
-## S čím pracuji
+## Co používám a co se učím
 
-- Denně: Debian, systemd, Home Assistant, YAML a Jinja, git.
-- Skripty a testy: Python, Bash; unittest, pytest — s asistencí agenta.
-- Základy: Kotlin, Java (kurz a jeden Android projekt).
+- **Denně** — Debian, systemd, Home Assistant, YAML a Jinja, git.
+- **Učím se** — Python a Bash (skripty a testy), Kotlin a Java (základy).
+- **Kód mi pomáhá psát AI agent** — čtu ho, testuji a rozhoduji o něm.
 
 ## Zázemí
 
