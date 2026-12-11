@@ -15,7 +15,7 @@ Doma provozuju Linux server s Home Assistantem a učím se u toho testovat: kaž
 
 - Mapa serveru: [docs/server-map.md](docs/server-map.md).
 - Dva případy z praxe: [docs/case-study.md](docs/case-study.md).
-- [agora-pro-setup](https://github.com/painter99/agora-pro-setup) — popisy chyb pro autora aplikace, se kroky a očekávaným chováním.
+- [agora-pro-setup](https://github.com/painter99/agora-pro-setup) — popisy chyb pro autora aplikace, s kroky a očekávaným chováním.
 - [cad-workshop](https://github.com/painter99/cad-workshop) — 3D model, výkres a testy rozměrů.
 - [wsw-olomouc](https://github.com/painter99/wsw-olomouc) — testy a CI pro změny na zařízení.
 
@@ -39,7 +39,7 @@ Doma provozuju Linux server s Home Assistantem a učím se u toho testovat: kaž
 
 ## Zázemí
 
-Patnáct a více let ve výrobě: kontrola kvality, měření, evidence vad a obsluha řídicích panelů v práškovací lakovně. Vyučený elektronik, v roce 2024 kurz Junior Tester (Engeto); [práce z kurzu](https://github.com/painter99/engeto).
+Více než patnáct let ve výrobě: kontrola kvality, měření, evidence vad a obsluha řídicích panelů v práškovací lakovně. Vyučený elektronik, v roce 2024 kurz Junior Tester (Engeto); [práce z kurzu](https://github.com/painter99/engeto).
 
 ## Kontakt
 
