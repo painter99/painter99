@@ -26,6 +26,8 @@ Server map: [docs/server-map.md](docs/server-map.md)
 - **Git and review** — every change has its own branch and history, review is part of the process.
 - **Backup and restore** — I back up the server and regularly test restoring from backup.
 
+Two cases from practice: [case study](docs/case-study.en.md) — how I find a cause and verify a fix.
+
 ## How I work
 
 - Small steps: one task, one branch, one commit.

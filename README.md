@@ -26,6 +26,8 @@ Mapa serveru: [docs/server-map.md](docs/server-map.md)
 - **Git a review** — každá změna má vlastní větev a historii, review je součástí postupu.
 - **Zálohy a obnova** — server zálohuji a obnovu ze zálohy pravidelně zkouším.
 
+Dva případy z praxe: [case study](docs/case-study.md) — jak hledám příčinu a jak ověřuji opravu.
+
 ## Jak pracuji
 
 - Malé kroky: jedno zadání, jedna větev, jeden commit.
