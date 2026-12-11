@@ -2,68 +2,44 @@
 
 # Pavel Mareš
 
-Junior QA tester — looking for a first role in testing, IT support, or technical work in manufacturing. Olomouc, Czech Republic; remote or on-site.
+I run a Linux server at home with Home Assistant, and it teaches me testing: I take every change through tests and review, and I file bugs in other people's applications so they can be reproduced. I am looking for a junior role in QA, IT support, or technical quality control in manufacturing.
 
-## What I am looking for
+## What I enjoy
 
-- A junior role in QA, testing, or IT support; I am looking for a first opportunity.
-- Technical work in manufacturing where quality control and measurement count.
-- I bring more than fifteen years of shop-floor practice, the Junior Tester course, and my own projects with tests and CI.
+- The server runs in KVM and its configuration lives in git, so the state can be repeated from history.
+- Home Assistant handles my reminders, a daily overview, and phone notifications.
+- When something breaks, I measure before I touch the configuration; I treat a log as a hypothesis and verify it from both sides.
+- I am learning testing: tests and CI on my own projects, and reproducible bug reports.
 
-## What I am working on now
+## What came out of it
 
-- I run a Linux server at home with Home Assistant in KVM; I keep the configuration in a private git repository and deploy it via Git pull.
-- I write and extend automations — reminders, summaries, phone notifications — and check them with my own controls.
-- I am learning testing: I take my own projects through tests and CI, and I file reproducible bugs in other people's applications.
-
-Server map: [docs/server-map.md](docs/server-map.md)
+- Server map: [docs/server-map.md](docs/server-map.md).
+- Two cases from practice: [docs/case-study.en.md](docs/case-study.en.md).
+- [agora-pro-setup](https://github.com/painter99/agora-pro-setup) — bug write-ups for an application's author, with steps and expected behaviour.
+- [cad-workshop](https://github.com/painter99/cad-workshop) — a 3D model, a drawing, and dimension tests.
+- [wsw-olomouc](https://github.com/painter99/wsw-olomouc) — tests and CI for changes deployed to a device.
 
 ## What I can show
 
-- **Tests and gates** — in [cad-workshop](https://github.com/painter99/cad-workshop) and [wsw-olomouc](https://github.com/painter99/wsw-olomouc) automated tests check dimensions and behaviour.
-- **CI** — changes go through GitHub Actions; a green run is the condition for the next step.
-- **Reproducible bug reports** — I file Agora bugs with steps, expected and actual behaviour; the author acknowledged them in [issue #133](https://github.com/newo-ether/Agora/issues/133#issuecomment-7126076491).
-- **Git and review** — every change has its own branch and history, review is part of the process.
-- **Backup and restore** — I back up the server and regularly test restoring from backup.
-
-Two cases from practice: [case study](docs/case-study.en.md) — how I find a cause and verify a fix.
+- Tests and CI in cad-workshop and wsw-olomouc check dimensions and behaviour.
+- Reproducible bug reports for Agora: steps, expected and actual behaviour; the author acknowledged them in [issue #133](https://github.com/newo-ether/Agora/issues/133#issuecomment-7126076491): "That kind of report is worth more than any test suite I could write."
+- Backup and restore test: I back up the server and regularly test restoring it, not just that a backup exists.
 
 ## How I work
 
 - Small steps: one task, one branch, one commit.
-- A gate: tests and a check before a change moves on.
-- Review by a second model and manual approval; the agent gets only the permissions I grant.
+- A gate: tests and review before a change moves on.
+- Manual approval; the agent gets only the permissions I grant. An AI agent helps me write the code; I understand it because every change goes through tests and review.
 
-```mermaid
-flowchart TB
-    A[Task] --> B[Tests]
-    B --> C[Review]
-    C --> D[Deploy]
-```
+## What I work with
 
-## Selected projects
-
-- **[agora-pro-setup](https://github.com/painter99/agora-pro-setup)** — shows I can describe a bug so the app's author can act on it.
-- **[cad-workshop](https://github.com/painter99/cad-workshop)** — shows I can turn a requirement into a measurable criterion and have tests verify it.
-- **[wsw-olomouc](https://github.com/painter99/wsw-olomouc)** — shows I can carry a change through tests and CI to verification on a device.
-
-## Technologies
-
-- **Daily** — Debian, systemd, Home Assistant, YAML and Jinja, git, GitHub Actions
-- **Scripts and tests** — Python, Bash; unittest, pytest, shell gates
-- **Basics** — Kotlin, Java (a course and one Android project)
-- **Marginal** — Neo4j, Graphiti, MCP
-
-An AI agent helps me write the code; I understand it because every change goes through tests and review.
+- Daily: Debian, systemd, Home Assistant, YAML and Jinja, git.
+- Scripts and tests: Python, Bash; unittest, pytest — with the agent's assistance.
+- Basics: Kotlin, Java (a course and one Android project).
 
 ## Background
 
-Fifteen-plus years in industrial manufacturing: quality control, measurement, defect logging, and control panel operation in a powder coating plant. Trained electronics mechanic. In 2024 I completed the Junior Tester course (Engeto); my [coursework](https://github.com/painter99/engeto) is in the repository.
-
-## Recognition
-
-> "Thanks for offering, and for the thorough writeup in your agora-pro-setup repo... That kind of report is worth more than any test suite I could write."
-> — [newo-ether](https://github.com/newo-ether), author of [Agora](https://github.com/newo-ether/Agora), [issue #133](https://github.com/newo-ether/Agora/issues/133#issuecomment-7126076491)
+Fifteen-plus years in manufacturing: quality control, measurement, defect logging, and control panel operation in a powder coating plant. Trained electronics mechanic, 2024 Junior Tester course (Engeto); [coursework](https://github.com/painter99/engeto).
 
 ## Contact
 

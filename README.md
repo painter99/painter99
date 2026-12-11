@@ -2,68 +2,44 @@
 
 # Pavel Mareš
 
-Junior QA tester — hledám práci v testování, IT podpoře nebo v technické práci ve výrobě. Olomouc, remote i on-site.
+Doma provozuju Linux server s Home Assistantem a učím se u toho testovat: každou změnu ženu přes testy a review, u cizích aplikací hlásím chyby tak, aby se daly zopakovat. Hledám juniorní práci v QA, IT podpoře nebo v technické kontrole ve výrobě.
 
-## Co hledám
+## Čím se bavím
 
-- Juniorní pozici v QA, testování nebo IT podpoře; hledám první zkušenost.
-- Technickou práci ve výrobě, kde se uplatní kontrola kvality a měření.
-- Nabízím více než patnáct let praxe z výroby, kurz Junior Tester a vlastní projekty s testy a CI.
+- Server mám v KVM a konfiguraci v gitu, takže se stav dá zopakovat z historie.
+- Home Assistant mi řeší připomínky, přehled dne a notifikace do telefonu.
+- Když něco nefunguje, měřím dřív, než sáhnu do konfigurace; log beru jako hypotézu, kterou ověřím z obou stran.
+- Učím se testování: testy a CI u vlastních projektů a reprodukovatelné bug reporty.
 
-## Čím se teď zabývám
+## Co z toho vzniklo
 
-- Doma provozuji Linux server s Home Assistantem v KVM; konfiguraci držím v soukromém gitu a nasazuji přes Git pull.
-- Píšu a rozšiřuji automatizace — připomínky, přehledy, notifikace do telefonu — a hlídám je vlastními kontrolami.
-- Učím se testování: svoje projekty ženu přes testy a CI, u cizích aplikací hlásím reprodukovatelné chyby.
-
-Mapa serveru: [docs/server-map.md](docs/server-map.md)
+- Mapa serveru: [docs/server-map.md](docs/server-map.md).
+- Dva případy z praxe: [docs/case-study.md](docs/case-study.md).
+- [agora-pro-setup](https://github.com/painter99/agora-pro-setup) — popisy chyb pro autora aplikace, se kroky a očekávaným chováním.
+- [cad-workshop](https://github.com/painter99/cad-workshop) — 3D model, výkres a testy rozměrů.
+- [wsw-olomouc](https://github.com/painter99/wsw-olomouc) — testy a CI pro změny na zařízení.
 
 ## Co umím doložit
 
-- **Testy a brány** — v [cad-workshop](https://github.com/painter99/cad-workshop) a [wsw-olomouc](https://github.com/painter99/wsw-olomouc) hlídají rozměry a chování automatické testy.
-- **CI** — změny procházejí GitHub Actions; zelený běh je podmínka dalšího kroku.
-- **Reprodukovatelné bug reporty** — k Agoře hlásím chyby s kroky a očekávaným i skutečným chováním; autor je ocenil v [issue #133](https://github.com/newo-ether/Agora/issues/133#issuecomment-7126076491).
-- **Git a review** — každá změna má vlastní větev a historii, review je součástí postupu.
-- **Zálohy a obnova** — server zálohuji a obnovu ze zálohy pravidelně zkouším.
-
-Dva případy z praxe: [case study](docs/case-study.md) — jak hledám příčinu a jak ověřuji opravu.
+- Testy a CI v projektech cad-workshop a wsw-olomouc hlídají rozměry i chování.
+- Reprodukovatelné bug reporty k Agoře: kroky, očekávané a skutečné chování; autor je ocenil v [issue #133](https://github.com/newo-ether/Agora/issues/133#issuecomment-7126076491): „That kind of report is worth more than any test suite I could write.“
+- Zálohy a test obnovy: server zálohuji a obnovu pravidelně zkouším, ne jen že záloha existuje.
 
 ## Jak pracuji
 
 - Malé kroky: jedno zadání, jedna větev, jeden commit.
-- Brána: testy a kontrola, než změna postoupí dál.
-- Review druhým modelem a ruční schválení; agent má jen práva, která mu dám.
+- Brána: testy a review, než změna postoupí dál.
+- Ruční schválení; agent má jen práva, která mu dám. Kód mi pomáhá psát AI agent; rozumím mu proto, že každá změna projde testy a review.
 
-```mermaid
-flowchart TB
-    A[Zadání] --> B[Testy]
-    B --> C[Review]
-    C --> D[Nasazení]
-```
+## S čím pracuji
 
-## Vybrané projekty
-
-- **[agora-pro-setup](https://github.com/painter99/agora-pro-setup)** — dokazuje, že umím popsat chybu tak, aby s ní autor aplikace mohl pracovat.
-- **[cad-workshop](https://github.com/painter99/cad-workshop)** — dokazuje, že umím převést požadavek na měřitelné kritérium a nechat ho ověřit testy.
-- **[wsw-olomouc](https://github.com/painter99/wsw-olomouc)** — dokazuje, že umím dotáhnout změnu přes testy a CI až k ověření na zařízení.
-
-## Technologie
-
-- **Denně** — Debian, systemd, Home Assistant, YAML a Jinja, git, GitHub Actions
-- **Skripty a testy** — Python, Bash; unittest, pytest, shellové branky
-- **Základy** — Kotlin, Java (kurz a jeden Android projekt)
-- **Okrajově** — Neo4j, Graphiti, MCP
-
-Kód mi pomáhá psát AI agent; rozumím mu proto, že každá změna projde testy a review.
+- Denně: Debian, systemd, Home Assistant, YAML a Jinja, git.
+- Skripty a testy: Python, Bash; unittest, pytest — s asistencí agenta.
+- Základy: Kotlin, Java (kurz a jeden Android projekt).
 
 ## Zázemí
 
-Více než patnáct let v průmyslové výrobě: kontrola kvality, měření, evidence vad a obsluha řídicích panelů v práškovací lakovně. Vyučený elektronik. V roce 2024 jsem absolvoval kurz Junior Tester (Engeto); [práce z kurzu](https://github.com/painter99/engeto) jsou v repozitáři.
-
-## Uznání
-
-> „Thanks for offering, and for the thorough writeup in your agora-pro-setup repo... That kind of report is worth more than any test suite I could write.“
-> — [newo-ether](https://github.com/newo-ether), autor aplikace [Agora](https://github.com/newo-ether/Agora), [issue #133](https://github.com/newo-ether/Agora/issues/133#issuecomment-7126076491)
+Patnáct a více let ve výrobě: kontrola kvality, měření, evidence vad a obsluha řídicích panelů v práškovací lakovně. Vyučený elektronik, v roce 2024 kurz Junior Tester (Engeto); [práce z kurzu](https://github.com/painter99/engeto).
 
 ## Kontakt
 
