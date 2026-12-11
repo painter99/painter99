@@ -10,6 +10,14 @@ Junior QA tester — hledám práci v testování, IT podpoře nebo v technické
 - Technickou práci ve výrobě, kde se uplatní kontrola kvality a měření.
 - Nabízím více než patnáct let praxe z výroby, kurz Junior Tester a vlastní projekty s testy a CI.
 
+## Čím se teď zabývám
+
+- Doma provozuji Linux server s Home Assistantem v KVM; konfiguraci držím v soukromém gitu a nasazuji přes Git pull.
+- Píšu a rozšiřuji automatizace — připomínky, přehledy, notifikace do telefonu — a hlídám je vlastními kontrolami.
+- Učím se testování: svoje projekty ženu přes testy a CI, u cizích aplikací hlásím reprodukovatelné chyby.
+
+Mapa serveru: [docs/server-map.md](docs/server-map.md)
+
 ## Co umím doložit
 
 - **Testy a brány** — v [cad-workshop](https://github.com/painter99/cad-workshop) a [wsw-olomouc](https://github.com/painter99/wsw-olomouc) hlídají rozměry a chování automatické testy.
@@ -39,11 +47,12 @@ flowchart TB
 
 ## Technologie
 
-- **Systém a provoz** — Debian, systemd, KVM, git, GitHub Actions
-- **Testování** — unittest, pytest, shellové branky
-- **Automatizace** — Home Assistant, YAML, Jinja
-- **Jazyky** — Python, Bash, Kotlin
-- **Data a AI** — Neo4j, Graphiti, OpenCode, MCP
+- **Denně** — Debian, systemd, Home Assistant, YAML a Jinja, git, GitHub Actions
+- **Skripty a testy** — Python, Bash; unittest, pytest, shellové branky
+- **Základy** — Kotlin, Java (kurz a jeden Android projekt)
+- **Okrajově** — Neo4j, Graphiti, MCP
+
+Kód mi pomáhá psát AI agent; rozumím mu proto, že každá změna projde testy a review.
 
 ## Zázemí
 

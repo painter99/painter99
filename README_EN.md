@@ -10,6 +10,14 @@ Junior QA tester — looking for a first role in testing, IT support, or technic
 - Technical work in manufacturing where quality control and measurement count.
 - I bring more than fifteen years of shop-floor practice, the Junior Tester course, and my own projects with tests and CI.
 
+## What I am working on now
+
+- I run a Linux server at home with Home Assistant in KVM; I keep the configuration in a private git repository and deploy it via Git pull.
+- I write and extend automations — reminders, summaries, phone notifications — and check them with my own controls.
+- I am learning testing: I take my own projects through tests and CI, and I file reproducible bugs in other people's applications.
+
+Server map: [docs/server-map.md](docs/server-map.md)
+
 ## What I can show
 
 - **Tests and gates** — in [cad-workshop](https://github.com/painter99/cad-workshop) and [wsw-olomouc](https://github.com/painter99/wsw-olomouc) automated tests check dimensions and behaviour.
@@ -39,11 +47,12 @@ flowchart TB
 
 ## Technologies
 
-- **System and operations** — Debian, systemd, KVM, git, GitHub Actions
-- **Testing** — unittest, pytest, shell gates
-- **Automation** — Home Assistant, YAML, Jinja
-- **Languages** — Python, Bash, Kotlin
-- **Data and AI** — Neo4j, Graphiti, OpenCode, MCP
+- **Daily** — Debian, systemd, Home Assistant, YAML and Jinja, git, GitHub Actions
+- **Scripts and tests** — Python, Bash; unittest, pytest, shell gates
+- **Basics** — Kotlin, Java (a course and one Android project)
+- **Marginal** — Neo4j, Graphiti, MCP
+
+An AI agent helps me write the code; I understand it because every change goes through tests and review.
 
 ## Background
 
