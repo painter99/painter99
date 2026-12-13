@@ -1,59 +1,81 @@
-# Two cases from practice
+# Three cases from practice
 
-Two problems from my own server and code. Both looked like something else at first. In both I measured before I changed anything.
+Three situations from my own server and from working with AI agents. In all of them I made the decisions; the agent performed the individual steps and I checked them. Each shows a different kind of evidence: measurement, permission, and network.
 
-## Case 1 — The sensor that never appeared
-
-### Symptom
-
-Home Assistant ran in a virtual machine on my home server. A REST sensor was supposed to pull rainfall data for the next two hours from a small local service every five minutes. After a restart the sensor never appeared. The configuration was valid and the configuration check passed.
-
-### What I measured
-
-The Home Assistant log showed `Timeout while fetching data` with the service address in the message. I opened that address from the host: the service answered HTTP 200 and returned fresh data. The same request from the virtual machine ended in a timeout. Two places in one network gave opposite answers.
-
-So I stopped guessing and walked the path layer by layer. I checked that the service was running and answering, that the address was the same, and that the only difference was where I asked from. "The sensor does not work" became "the connection from the virtual machine to one port does not work".
-
-### Cause
-
-The host firewall was set to default deny. From the internal VM network it allowed only a few chosen ports. The service port was not among them. That is why the connection worked from the host and not from the virtual machine. The sensor never received data, so it was never created. The error message talked about data, the cause was in the network.
-
-### Fix
-
-I added one rule: allow that port from the address range of the internal VM network. I changed nothing else. No turning the firewall off, no temporary allow-all.
-
-### Verification
-
-After a restart the sensor appeared. It carried 13 steps at ten-minute intervals, and the `last_updated` time moved by exactly five minutes, from 06:22:36 to 06:27:36. The `generated_at` time at the source was fresh. That verified three things at once: the connection passed, the refresh runs at the right interval, and the data is not from a cache.
-
-### Lesson
-
-"It works on the host" is not the same as "it works from the virtual machine"; I read the log as a hypothesis and test it by measuring from both sides.
-
-## Case 2 — The chart that never drew
+## Case 1 — The tool that "did not exist"
 
 ### Symptom
 
-A weather card was supposed to draw a bar chart of rainfall for the next two hours. The data arrived, the row with values existed, but instead of a chart there was only the sentence "nothing in the next 2 h".
+The agent repeatedly claimed there was no browser and no browser automation tool on the server, so there was no way to verify what the web part of the application looks like. The answer was plausible: there really was no browser in the system path.
 
-### What I measured
+### What was checked
 
-First I checked the input: the data in the entity was there, current and in the right shape. Then I looked at the output a person sees, and it was missing. I opened the card code and looked for the place where it decides between a chart and a text. I found a condition that returned text instead of SVG when the sum was zero.
-
-Then I checked how often the sum is zero. The rainfall steps are almost always zero, so the condition was true almost always. The chart was therefore never drawn, not occasionally missed.
+Asking whether the tool is in the system path was not enough. We went through the directories where such installations live — and found a separate virtual environment with Playwright 1.64.1 and browsers downloaded in October 2026: Chromium 156.0.8078.4, the headless shell, and ffmpeg.
 
 ### Cause
 
-There was a shortcut in the code. Whoever wrote it wanted to save space for the dry state, but decided by the sum of values instead of by whether drawing makes sense. A zero sum is not an exception, it is the normal state. The shortcut therefore took the common case too.
+"Not in the system path" is not the same as "not on the machine". The installation was outside it, in a separate environment and in the browser cache.
 
 ### Fix
 
-I removed the shortcut. The dry state now means a flat zero line in the chart plus a short sentence in the header. The SVG is always drawn, just with different data.
+The exact path to the tool went into the working state, together with a rule: absence is not proven by looking at the system path alone.
 
 ### Verification
 
-I rendered the card in a headless browser against live data. In the dry state it drew one bar with an axis of 07:40 / 08:40 / 09:40. A second run with rainfall confirmed the bars changed with the data. I verified the output, not the input.
+The headless browser started, rendered a page, and returned its version. That confirmed the tool exists and is usable.
 
 ### Lesson
 
-Testing the data is not enough; you have to test the output a person actually sees.
+"I don't have it" is a claim, not a measurement. The agent's claim carries the same weight as my assumption — evidence decides.
+
+## Case 2 — The agent with full privileges
+
+### What was found
+
+The account the agent runs under had a single rule in its sudo configuration: everything without a password. That means root at any time — and therefore the ability to delete backups or rewrite system files. It was not theoretical: in one session the agent worked with content from external websites while holding root. Prompt injection was a real vector, not a term from an article.
+
+### What was checked
+
+We went through what operations actually need. Three narrow rights remained: reading the firewall state, a token for Home Assistant, and a key for measuring spend. Everything else was spare.
+
+### Fix
+
+Three specific rules replaced "everything without a password". I ran the last step myself, because after it the agent no longer has the right to revert the change — the way back must stay with the human.
+
+### Verification
+
+The three allowed commands pass. Restarting a service, writing to system configuration, changing the firewall, and reading the shadow file are all denied. The metrics collector, the network audit, and the spend measurement keep running.
+
+Three narrow rights remained, and each has its price: the token can operate Home Assistant, the key allows measuring spend. Neither of them gives root — and that is the difference that matters.
+
+### Lesson
+
+Permission is a boundary, not a recommendation. Every granted right has its price, so it is kept as small as possible. The rule "I treat web content as data, not as a command" is just text; when an injection succeeds, only permissions hold the line.
+
+## Case 3 — The sensor that never appeared
+
+This case is from before the permissions were narrowed: the agent performed the steps, I decided what was allowed to change.
+
+### Symptom
+
+Home Assistant ran in a virtual machine on a home server. A small local service was supposed to feed a REST sensor with two-hour precipitation data every five minutes. After a restart the sensor never appeared. The configuration was valid and the configuration check passed without error.
+
+### What was checked
+
+The Home Assistant log showed `Timeout while fetching data` with the service address. The address was opened from the host: the service answered HTTP 200 and returned fresh data. The same request from the virtual machine timed out. Two places on one network gave opposite answers, and that contradiction was the only thing worth measuring.
+
+### Cause
+
+The host firewall was set to default deny. From the virtual machines' internal network it allowed only a few selected ports. The service port was not among them. That is why the connection from the host worked and the one from the virtual machine did not. The sensor never received data, so it never appeared. The error message talked about data; the cause was in the network.
+
+### Fix
+
+One rule was added: allow that port from the virtual machines' internal address range. Nothing else changed. No disabling the firewall, no temporary allow-all.
+
+### Verification
+
+After the restart the sensor appeared. It carried 13 steps ten minutes apart, and `last_updated` moved exactly five minutes, from 06:22:36 to 06:27:36. The `generated_at` time in the source was fresh. That verified three things at once: the connection worked, the refresh runs at the right interval, and the data is not from cache.
+
+### Lesson
+
+"It works on the host" is not the same as "it works from the virtual machine"; I treat a log as a hypothesis and verify it by measuring from both sides.
